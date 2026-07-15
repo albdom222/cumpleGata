@@ -1,0 +1,586 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+
+}
+
+body{
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    font-family:"Inter",sans-serif;
+    background:#a6ffe7;
+    color:#1f1f1f;
+    overflow-x:hidden;
+    background-color: #ffeadb;
+
+}
+
+
+/* ========================= */
+/* LOADER */
+/* ========================= */
+
+.loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#ffeadb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    transition:1s;
+
+}
+
+.loader h1{
+
+    font-family:"Playfair Display";
+
+    font-size: 2rem;
+
+    font-weight:500;
+
+    opacity:0;
+
+    animation:fadeLoader 2s forwards;
+
+}
+
+.loader.hide{
+
+    opacity:0;
+
+    pointer-events:none;
+
+}
+
+@keyframes fadeLoader{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:60px;
+
+}
+
+.hero-content{
+
+    max-width:900px;
+
+}
+
+.subtitle{
+
+    text-transform:uppercase;
+
+    letter-spacing:5px;
+
+    color:#8a8a8a;
+
+    margin-bottom:30px;
+
+    font-size:.85rem;
+
+}
+
+.hero h1{
+
+    font-family:"Playfair Display";
+
+    font-size:4.5rem;
+
+    line-height:1.2;
+
+    font-weight:500;
+
+    margin-bottom:60px;
+
+}
+
+button{
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    background:black;
+
+    color:white;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    background:#444;
+
+}
+
+
+
+/* ========================= */
+/* SECCIONES */
+/* ========================= */
+
+section{
+
+    padding:140px 8%;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    font-family:"Playfair Display";
+
+    font-size:3rem;
+
+    margin-bottom:60px;
+
+}
+
+section p{
+
+    line-height:1.8;
+
+    font-size:1.15rem;
+
+}
+
+
+
+/* ========================= */
+/* GALERÍA */
+/* ========================= */
+
+.slider{
+
+    width:100%;
+
+    overflow:hidden;
+
+    border-radius:28px;
+
+    box-shadow:
+
+    0 30px 60px rgba(0,0,0,.10);
+
+}
+
+.slides{
+
+    display:flex;
+
+    transition:transform 1s ease;
+
+}
+
+.slides img{
+
+    min-width:100%;
+
+    height:78vh;
+
+    object-fit:cover;
+
+    animation:zoomPhoto 12s linear infinite alternate;
+
+}
+
+@keyframes zoomPhoto{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+.caption{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-size:1.3rem;
+
+    color:#666;
+
+    min-height:35px;
+
+}
+
+
+
+/* ========================= */
+/* FRASE */
+/* ========================= */
+
+.quote{
+
+    text-align:center;
+
+}
+
+.quote h2{
+
+    margin-bottom:20px;
+
+}
+
+.quote h3{
+
+    font-family:"Playfair Display";
+
+    font-size:2rem;
+
+    margin-bottom:40px;
+
+    color:#777;
+
+}
+
+.quote p{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+
+
+/* ========================= */
+/* DESTINO */
+/* ========================= */
+
+.destination{
+
+    text-align:center;
+
+}
+
+.terminal{
+
+    width:700px;
+
+    max-width:100%;
+
+    margin:60px auto;
+
+    background:#101010;
+
+    color:#4CFF6C;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:left;
+
+    font-family:monospace;
+
+    font-size:1rem;
+
+    min-height:220px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.18);
+
+}
+
+
+
+/* ========================= */
+/* MAPA */
+/* ========================= */
+
+.map-section{
+
+    text-align:center;
+
+}
+
+iframe{
+
+    width:100%;
+
+    height:550px;
+
+    border:none;
+
+    border-radius:30px;
+
+    margin-top:40px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.12);
+
+}
+
+
+
+/* ========================= */
+/* CONTADOR */
+/* ========================= */
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    margin-top:70px;
+
+    flex-wrap:wrap;
+
+}
+
+.timer div{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:30px;
+
+    background:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.timer span{
+
+    font-size:3rem;
+
+    font-weight:600;
+
+}
+
+.timer small{
+
+    margin-top:10px;
+
+    color:#777;
+
+}
+
+
+
+/* ========================= */
+/* FINAL */
+/* ========================= */
+
+.ending{
+
+    text-align:center;
+
+}
+
+.ending p{
+
+    max-width:700px;
+
+    margin:20px auto;
+
+}
+
+.ending h3{
+
+    margin-top:60px;
+
+    font-size:2rem;
+
+    font-family:"Playfair Display";
+
+}
+
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+
+    padding:50px;
+
+    text-align:center;
+
+    color:#999;
+
+    font-size:.9rem;
+
+}
+
+
+
+/* ========================= */
+/* ANIMACIONES */
+/* ========================= */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:1.2s;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+.hero{
+
+padding:40px;
+
+}
+
+.hero h1{
+
+font-size:clamp(2.6rem,8vw,5rem);
+
+}
+
+section{
+
+padding:80px 7%;
+
+}
+
+section h2{
+
+font-size:clamp(2rem,6vw,3rem);
+
+}
+
+.slides img{
+
+height:60vh;
+
+}
+
+.timer{
+
+gap:20px;
+
+}
+
+.timer div{
+
+width:120px;
+height:120px;
+
+}
+
+.timer span{
+
+font-size:2.2rem;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
