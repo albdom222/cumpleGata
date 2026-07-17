@@ -151,18 +151,18 @@ discoverButton.addEventListener("click", () => {
         "Conectando satélites...",
         "Buscando destino ideal...",
         "Gata leyendo cosas raras...",
-        "Analizando nivel de felicidad...",
-        "Nivel de felicidad rozando el 100%",
+        "Analizando nivel de felicidad..",
+        "Felicidad llegando al 100%",
         "Preparando maletas...",
-        "No me cabe todo en una sola maleta...",
-        "Calculando recuerdos futuros...",
         "",
         "DESTINO ENCONTRADO",
         "",
         "",
         "No es Andalucía...",
         "Pero tiene playa y SOL también...",
-        "Costa da Caparica 🇵🇹, volviendo al origen"
+        "Costa da Caparica 🇵🇹",
+        "Volviendo al origen..."
+
     ];
 
     let line = 0;
